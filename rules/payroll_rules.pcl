@@ -1,0 +1,8 @@
+
+# Default Payroll Calculation Language Rules
+
+# Calculate gross salary
+GROSS = BASIC + HOUSE + MEDICAL + TRANSPORT + BONUS
+
+# Calculate net salary
+NET = GROSS - DEDUCTIONS

@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Backup files
+*.bak
+*.old
+
+# IMPORTANT:
+# Do not commit real employee payroll records.
+# If data/employees.csv contains real personal or salary information,
+# add the following line:
+#
+# data/employees.csv
